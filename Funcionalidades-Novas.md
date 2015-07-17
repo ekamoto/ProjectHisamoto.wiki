@@ -2,3 +2,4 @@
 alterar seus dados
 2. Criar um esquema para saber quem está logado no sistema
 3. Criar chat
+4. Relatórios e possibilidade para imprimir
