@@ -1,1 +1,7 @@
-Welcome to the project_hisamoto wiki!
+Esse sistema foi escrito para atender minhas necessidades no gerenciamento das minhas contas.
+Foi desenvolvido de maneira simples, sem pensar em padrão de projetos ou eficiência, para isso
+tenho outros projetos e um framework próprio.
+O motivo de ter feito dessa forma é a facilidade na manutenção e desenvolvimento de idéias para melhorar
+suas funcionalidades.
+
+Observação: Esse sistema é um protótipo para uso pessoal.
